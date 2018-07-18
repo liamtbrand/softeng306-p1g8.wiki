@@ -13,6 +13,7 @@ Main Tasks
     Visualisation.
     Testing.
     Optimization.
+    Multithreading.
 
 Code Organisation
     Possible Gradle.
