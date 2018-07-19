@@ -1,0 +1,44 @@
+# 306 Group 8 Meeting
+2018-07-19
+
+- Project
+  - Planning
+  - WBS (D)
+  - Project Network (D)
+  - Gantt Chart (D)
+  - People Assignment
+  - Git Branch Management Plan (Too fine grained)
+  - Code Style
+- Design
+  - Requirements Analysis
+  - Research
+  - Architectural Design (how different components fit together)
+  - I/O Design (dot reading/writing and potential output to the console)
+  - Algorithmic Design
+  - Visualisation Design
+- Programming
+  - Connecting Interfaces
+  - File I/O System
+  - Valid Schedule Finder
+  - Single Thread Implementation
+  - Multi-Thread Implementation
+  - Visualization
+  - Optimisation
+- Deliverables
+  - Plan PDF
+  - Week 2 Presentation
+  - Week 3 Presentation
+  - Week 5 Presentation
+  - Week 4 Interviews
+  - Week 6 Interviews
+  - Basic Milestone (Valid Schedule)
+  - Final Implementation
+  - Peer Reviews
+  - Report
+- Documentation
+  - Wiki Documentation
+  - In-code comments including JavaDocs
+- Testing
+  - UNIT Tests
+  - Integration Tests
+  - Performance Tests (During Optimization)
