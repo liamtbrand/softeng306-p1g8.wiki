@@ -1,6 +1,8 @@
 # Algorithm
 These were some thoughts I was having during the lecture, and during readings, I thought it best to note them down so I don't forget. This is pretty much a brain dump, and so may or may not be accurate. Also Robert has kindly found a **very** applicable [Paper](https://researchspace.auckland.ac.nz/handle/2292/30213).
 
+A potentially useful set of slides about a parallel implementation of A* [here](https://spcl.inf.ethz.ch/Teaching/2013-dphpc/final/5.pdf).
+
 ## Theory and Targets
 NP-HARD problems are problems that have the property that every problem in NP can be reduced to them in polynomial time. This means that if an NP-HARD problem **H** takes **O(F(N))** time then every problem in NP can be solved in **O(P(F(N)))** where **F** is any function, and **P** is a polynomial. This means that it is unlikely that the problem can be solved in polynomial time.
 
