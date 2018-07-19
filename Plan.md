@@ -7,8 +7,6 @@
   - Project Network (D)
   - Gantt Chart (D)
   - People Assignment
-  - Git Branch Management Plan (Too fine grained)
-  - Code Style
 - Design
   - Requirements Analysis
   - Research
