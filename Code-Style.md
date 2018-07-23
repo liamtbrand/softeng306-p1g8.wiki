@@ -18,3 +18,9 @@ Use packages to hide components from each other. Always use the lowest access mo
 
 ## Tabs / Underscores
 Use tabs, no exceptions. Any form of Hungarian notation or unnecessary prefixes are discouraged, they make code harder to read and are not meaningful to the compiler. e.g. strFlag could actually be a Stream for all we know.
+
+## @Override
+When overriding a method by class extension or interface implementation the @Override annotation must be used.
+
+## Imports
+Remove all unused imports and do not use the * wildcard in your imports.
