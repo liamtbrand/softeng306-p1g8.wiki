@@ -1,5 +1,9 @@
 # Architectural Design
 
+
+![DataFlow Diagram](/DataFlow%20Diagram.jpg)
+
+
 ## Interfaces / Contracts
 ### DOT File Reader
 * readDOTFile(Path path): TaskGraph
