@@ -1,8 +1,6 @@
 # Architectural Design
 
-
-![DataFlow Diagram](/DataFlow%20Diagram.jpg)
-
+![DataFlow Diagram](https://github.com/liamtbrand/softeng306-p1g8/wiki/DataFlow%20Diagram.jpg)
 
 ## Interfaces / Contracts
 ### DOT File Reader
