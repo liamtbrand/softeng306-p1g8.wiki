@@ -11,7 +11,7 @@ Create immutable representations of TaskGraphs.
 
 class TaskGraphBuilder
 
-[*class* **TaskGraph**](/Class%20:%20TaskGraph)<br>
+[*class* **TaskGraph**](../class-:-TaskGraph)<br>
 &emsp;&emsp;`An immutable representation of the DAG, including the weight annotations.`
 
 - class Task
