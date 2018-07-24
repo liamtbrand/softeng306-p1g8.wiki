@@ -2,6 +2,15 @@
 
 ![DataFlow Diagram](https://github.com/liamtbrand/softeng306-p1g8/wiki/DataFlow%20Diagram.jpg)
 
+## Topics
+
+### Modules
+
+- DOTFile
+  - Module to read TaskGraph objects into memory from DOT files.
+- TaskGraph
+  - Framework to create immutable representations of Task Graphs.
+
 ## Interfaces / Contracts
 ### DOT File Reader
 * readDOTFile(Path path): TaskGraph
