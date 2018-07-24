@@ -1,5 +1,5 @@
 > package se306group8.scheduleoptimizer.taskgraph
-# TaskGraph
+
 Create immutable representations of TaskGraphs.
 
 ## Overview
