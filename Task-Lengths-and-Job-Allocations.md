@@ -22,6 +22,6 @@ Who's responsable for what.
 | Code Documentation | 1 day | Everyone as needed, Liam |
 | Performance Test Suite | 3 days | Robert |
 | Unit Test Suite | 2 days | Everyone as needed, Liam |
-| Integration Test Suite | 2 days |  |
+| Integration Test Suite | 2 days | Cyrus |
 | Written Report | 5 days | Everyone |
 | Peer Evaluations | 2 days | Everyone |
