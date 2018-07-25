@@ -17,8 +17,8 @@ Who's responsable for what.
 | Visualisation Implementation | 10 days | Molly, Cyrus |
 | Connecting Interfaces | 2 days | Liam |
 | Valid Scheduling Implementation | 3 days | Liam |
-| Optimal Single-thread Scheduling Implementation | 6 days | |
-| Optimal Multi-thread Scheduling Implementation | 6 days | |
+| Optimal Single-thread Scheduling Implementation | 6 days | Everyone |
+| Optimal Multi-thread Scheduling Implementation | 6 days | Everyone |
 | Code Documentation | 1 day | Everyone as needed, Liam |
 | Performance Test Suite | 3 days | Robert |
 | Unit Test Suite | 2 days | Everyone as needed, Liam |
