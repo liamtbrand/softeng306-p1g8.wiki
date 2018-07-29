@@ -42,6 +42,7 @@ Particular strategies for duplicate removal are:
 * Processor ordering
 * Free task ordering
 * Horizon similarities
+* Identical Task similarities
 
 The Horizon similarity is difficult to avoid, and would **probably (not sure)** need some sort of HashSet to prune.
 
