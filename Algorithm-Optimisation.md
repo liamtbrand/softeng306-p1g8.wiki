@@ -59,6 +59,8 @@ The critical path in particular can be further refined in certain cases by takin
 ## Maximum Heuristics
 These heuristics are used to refine a global maximum which is used to remove branches of the solution tree who's minimums are larger than the global maximum. These solutions cannot possibly lead to an optimal solution.
 
+Any solution is a maximum heuristic. A simple greedy implementation is a good option for a maximum heuristic.
+
 ## Memory Savings
 Writing part of the data to disk when the main memory gets full should allow us to use far more memory than the other groups. The question is whether we can write to disk in the background and still have it counted as 'single threaded'.
 
