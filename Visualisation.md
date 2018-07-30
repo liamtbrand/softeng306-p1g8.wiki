@@ -12,3 +12,7 @@ Numerous sources of advice regarding Graph Visualisation in Java:
 * [Java graph library for dynamic visualisation](https://stackoverflow.com/questions/6162618/java-graph-library-for-dynamic-visualisation)
 * Reddit opinions on various promising [options](https://www.reddit.com/r/java/comments/6ogiwx/library_for_graph_visualization/)
 * [graphviz-java](https://github.com/nidi3/graphviz-java)
+
+Previous Year's implementations (for purely inspiration, of course):
+* [2016](https://github.com/Helen-Zhao/parallel-task-scheduler)
+* [2017](https://github.com/abtagle/revilo-task-scheduler/)
