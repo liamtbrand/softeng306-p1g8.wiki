@@ -8,14 +8,14 @@ Create immutable representations of TaskGraphs.
 
 ### Creating TaskGraphs
 
-[*class* **TaskGraphBuilder**](../class-:-TaskGraphBuilder)<br>
+*class* **TaskGraphBuilder**<br>
 &emsp;&emsp;`Build a TaskGraph object.`
 
-[*class* **TaskGraph**](../class-:-TaskGraph)<br>
+*class* **TaskGraph**<br>
 &emsp;&emsp;`An immutable representation of the DAG, including the weight annotations.`
 
-[*class* **Task**](../class-:-Task)<br>
+*class* **Task**<br>
 &emsp;&emsp;`An object that represents a single task in a task graph, with a weight, a name, and dependencies.`
 
-[*class* **Dependency**](../class-:-Dependency)<br>
+*class* **Dependency**<br>
 &emsp;&emsp;`An object that represents a dependency between two tasks in a graph, with a weight.`
