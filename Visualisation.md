@@ -7,6 +7,7 @@ Potential Ideas:
 * GraphStream; example visualisations using the library [here](https://www.youtube.com/watch?feature=player_embedded&v=XX5rRF6uxow)
 * A paper on different visualisations of Branch-and-Bound Algorithms can be found [here](http://web.ist.utl.pt/ist11038/compute/_linpro/2007OzaltinHR.pdf)
 * [JGraphX](https://github.com/jgraph/jgraphx)
+* Inclined towards libraries that allow integration of charts/tables, alongside other imagery?!
 
 Numerous sources of advice regarding Graph Visualisation in Java:
 * [Java graph library for dynamic visualisation](https://stackoverflow.com/questions/6162618/java-graph-library-for-dynamic-visualisation)
