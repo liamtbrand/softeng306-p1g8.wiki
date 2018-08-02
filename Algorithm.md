@@ -1,6 +1,8 @@
 # Algorithm
 These were some thoughts I was having during the lecture, and during readings, I thought it best to note them down so I don't forget. This is pretty much a brain dump, and so may or may not be accurate. Also Robert has kindly found a **very** applicable [Paper](https://researchspace.auckland.ac.nz/handle/2292/30213). And here [here](https://researchspace.auckland.ac.nz/bitstream/handle/2292/27803/whole.pdf) is another paper from Edwar.
 
+https://dl.acm.org/citation.cfm?id=6621
+
 A potentially useful set of slides about a parallel implementation of A* [here](https://spcl.inf.ethz.ch/Teaching/2013-dphpc/final/5.pdf).
 
 ## Theory and Targets
