@@ -1,1 +1,0 @@
-Represent a data dependency between two tasks, and a communication cost.
