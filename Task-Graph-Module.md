@@ -1,3 +1,5 @@
+![](TaskGraph%20UML.png)
+
 > package se306group8.scheduleoptimizer.taskgraph
 
 Create immutable representations of TaskGraphs.
