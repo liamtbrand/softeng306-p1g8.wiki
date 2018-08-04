@@ -12,3 +12,5 @@
   - Module to read TaskGraph objects from file to memory, and write Schedule objects from memory to disk.
 - [Task Graph Module](./Task-Graph-Module)
   - Module to create immutable representations of Task Graphs.
+
+[Algorithm Architecture](./Algorithm-Architecture)

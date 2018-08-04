@@ -1,4 +1,4 @@
-# Optimization
+# Java Optimization
 
 **DON'T OPTIMIZE UNTIL YOU HAVE PROFILED, AND ONLY WHEN YOU ARE DONE WRITING CODE**
 

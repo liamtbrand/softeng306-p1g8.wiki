@@ -5,6 +5,7 @@
 - [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
   - [Optimization](./Optimization)
+  - [UML and Overview](./Algorithm-Architecture)
   - [Greedy Scheduling Algorithm](./Greedy-Scheduling-Algorithm)
 - [Architectural Design](./Architectural-Design)
   - [Argument Parsing Module](./Argument-Parsing-Module)
