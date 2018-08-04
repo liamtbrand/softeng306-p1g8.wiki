@@ -1,1 +1,4 @@
-[Home](/)
+- [Home](./)
+- Project Info
+  - [Code Style](./)
+  - [Algorithm Design](./)
