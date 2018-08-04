@@ -1,10 +1,10 @@
 - [Home](./)
 - Project Info
   - [Code Style](./Code-Style)
-  - [Algorithm](./Algorithm)
+  - [Documentation Tutorial](./Documentation-Tutorial)
+- [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
   - [Optimization](./Optimization)
-  - [Documentation Tutorial](./Documentation-Tutorial)
 - [Architectural Design](./Architectural-Design)
   - [Argument Parsing Module](./Argument-Parsing-Module)
   - [DOT File Handler Module](./DOT-File-Handler-Module)
