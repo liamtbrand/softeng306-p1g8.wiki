@@ -14,4 +14,7 @@ The UML Diagram ideally also includes the responsibilities of each class/interfa
 
 To upload the diagrams to the wiki, clone with wiki repository and upload both the .xml for the diagram, as well as the rendered .png, with the same names. Important: don't forget the .xml as we don't want to have to recreate the diagram to modify it later.
 
+To add the images to the module's wiki page, use the following markdown formatting:<br>
+```![Alternative Text](./Image%20Name.png)```
+
 If there is an open issue for missing documentation on github, please close the issue when you have finished documenting it.
