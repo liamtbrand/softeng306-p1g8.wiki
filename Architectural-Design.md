@@ -10,5 +10,5 @@
   - Module to parse cli arguments and create Config objects.
 - [DOT File Handler Module](./DOT-File-Handler-Module)
   - Module to read TaskGraph objects from file to memory, and write Schedule objects from memory to disk.
-- TaskGraph
-  - Framework to create immutable representations of Task Graphs.
+- [Task Graph Module](./Task-Graph-Module)
+  - Module to create immutable representations of Task Graphs.
