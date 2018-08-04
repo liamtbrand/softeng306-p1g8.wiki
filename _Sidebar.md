@@ -2,3 +2,5 @@
 - Project Info
   - [Code Style](./Code-Style)
   - [Algorithm Design](./Algorithm-Design)
+- [Architectural Design](./Architectural-Design)
+  - [Argument Parsing Module](./Argument-Parsing-Module)
