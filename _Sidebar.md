@@ -3,6 +3,7 @@
   - [Code Style](./Code-Style)
   - [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
+  - [Optimization](./Optimization)
   - [Documentation Tutorial](./Documentation-Tutorial)
 - [Architectural Design](./Architectural-Design)
   - [Argument Parsing Module](./Argument-Parsing-Module)
