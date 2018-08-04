@@ -1,4 +1,4 @@
-# Schedule Storage
+# Schedule Storage and Reconstruction
 A* algorithms, and the related family run faster the more schedules they can store. We only have access to a limited amount of memory, so an important part of the optimisation will be to limit the storage of the schedule.
 
 This document explores the levels of compression we can apply as well as the computational trade-offs that will come along with this.
