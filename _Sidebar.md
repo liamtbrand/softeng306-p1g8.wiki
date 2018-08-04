@@ -5,6 +5,7 @@
 - [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
   - [Optimization](./Optimization)
+  - [Greedy Scheduling Algorithm](./Greedy-Scheduling-Algorithm)
 - [Architectural Design](./Architectural-Design)
   - [Argument Parsing Module](./Argument-Parsing-Module)
   - [DOT File Handler Module](./DOT-File-Handler-Module)
