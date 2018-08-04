@@ -1,5 +1,3 @@
-![](TaskGraph%20UML.png)
-
 > package se306group8.scheduleoptimizer.taskgraph
 
 Create immutable representations of TaskGraphs.
@@ -21,3 +19,11 @@ Create immutable representations of TaskGraphs.
 
 *class* **Dependency**<br>
 &emsp;&emsp;`An object that represents a dependency between two tasks in a graph, with a weight.`
+
+### UML
+![](TaskGraph%20UML.png)
+
+### Equals
+Equality testing on graphs was a needed piece of functionality for testing. Care had to be taken to make sure that the equality test did not get stuck in an infinite loop. The equality check progresses up from the point where the equals method was called to the top of the DAG, as well as down. But the chain of calls never reverses.
+
+To speed computation reference equality checks are taken at every point and are used as an early exit from the recursion.
