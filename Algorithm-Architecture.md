@@ -1,1 +1,1 @@
-![](Algorithm%20UML.png)
+![](./Algorithm%20UML.png)
