@@ -13,4 +13,4 @@
 - [Task Graph Module](./Task-Graph-Module)
   - Module to create immutable representations of Task Graphs.
 
-- [Algorithm Architecture](./Algorithm-Architecture)
+[Algorithm Architecture](./Algorithm-Architecture)
