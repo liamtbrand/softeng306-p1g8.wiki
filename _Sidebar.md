@@ -1,5 +1,5 @@
 - [Home](./)
-- Project Info
+- [Project Info](./Project-Info)
   - [Code Style](./Code-Style)
   - [Documentation Tutorial](./Documentation-Tutorial)
 - [Algorithm](./Algorithm)
