@@ -17,3 +17,4 @@ Numerous sources of advice regarding Graph Visualisation in Java:
 Previous Year's implementations (for purely inspiration, of course):
 * [2016](https://github.com/Helen-Zhao/parallel-task-scheduler)
 * [2017](https://github.com/abtagle/revilo-task-scheduler/)
+* [2017](https://github.com/wilmol/Digraph-Scheduler/)
