@@ -1,6 +1,8 @@
 - [Home](./)
 - Project Info
   - [Code Style](./Code-Style)
-  - [Algorithm Design](./Algorithm-Design)
+  - [Algorithm](./Algorithm)
+  - [Algorithm Optimisation](./Algorithm-Optimisation)
 - [Architectural Design](./Architectural-Design)
   - [Argument Parsing Module](./Argument-Parsing-Module)
+  - [DOT File Handler Module](./DOT-File-Handler-Module)
