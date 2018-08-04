@@ -17,5 +17,6 @@
   - [Plan](./Plan)
   - [Testing Log](./Testing-Log)
   - [Task Lengths and Job Allocations](./Task-Lengths-and-Job-Allocations)
+  - [Git](./Git-Practices)
 
 See Pages above for all other (including orphaned) pages.
