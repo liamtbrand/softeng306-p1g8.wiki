@@ -12,6 +12,7 @@
   - [DOT File Handler Module](./DOT-File-Handler-Module)
   - [Task Graph Module](./Task-Graph-Module)
 - [Visualisation](./Visualisation)
+- [JavaDocs](https://liamtbrand.com/softeng306-p1g8/javadocs/)
 - Admin
   - [Meetings](./Meetings)
   - [Plan](./Plan)
