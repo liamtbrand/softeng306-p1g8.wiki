@@ -2,9 +2,11 @@
 
 ## Writer
 The dot file writing system writes out the name of the file in the format:
-<br>`digraph "NAME" {`
+<br>`digraph "NAME" {`<br>
+
 All of the nodes are then written out as follows:
 <br>`NODE_NAME [weight=W, startTime=S, processor=P];`
+
 Then the links are written out:
 <br>`NODE_A -> NODE_B [weight=W]`
 
