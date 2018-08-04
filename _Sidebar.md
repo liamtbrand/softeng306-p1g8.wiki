@@ -9,10 +9,11 @@
   - [Argument Parsing Module](./Argument-Parsing-Module)
   - [DOT File Handler Module](./DOT-File-Handler-Module)
   - [Task Graph Module](./Task-Graph-Module)
+- [Visualisation](./Visualisation)
 - Admin
   - [Meetings](./Meetings)
   - [Plan](./Plan)
   - [Testing Log](./Testing-Log)
   - [Task Lengths and Job Allocations](./Task-Lengths-and-Job-Allocations)
 
-See Pages above for orphaned pages.
+See Pages above for all other (including orphaned) pages.
