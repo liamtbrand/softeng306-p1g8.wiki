@@ -2,7 +2,7 @@ Each module needs to be documented in the [Architectural Design](./Architectural
 
 When you create or update a module, make sure to update the corresponding documentation in the wiki.
 
-To create documentation for the module, create a new page for the module in the wiki with the module name, followed by Module, and add it to the sidebar, as well as to the [Architectural-Design](./Architectural-Design) page.
+To create documentation for the module, create a new page for the module in the wiki with the module name, followed by Module, and add it to the sidebar, as well as to the [Architectural Design](./Architectural-Design) page.
 
 Documentation for a module should include:
 - Data Flow Diagram
