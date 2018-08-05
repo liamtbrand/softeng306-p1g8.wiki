@@ -4,7 +4,6 @@
   - [Documentation Tutorial](./Documentation-Tutorial)
 - [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
-  - [Optimization](./Optimization)
   - [UML and Overview](./Algorithm-Architecture)
   - [Greedy Scheduling Algorithm](./Greedy-Scheduling-Algorithm)
 - [Architectural Design](./Architectural-Design)
