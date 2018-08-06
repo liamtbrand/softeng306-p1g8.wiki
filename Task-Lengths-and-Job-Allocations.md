@@ -12,13 +12,13 @@ Who's responsable for what.
 | Gantt Chart | 2 days | Molly |
 | Research | 4 days | James, Robert |
 | IO Design | 3 days | James | 
-| Algorithm Design | 9 days | James, Robert, Liam |
+| Algorithm Design | 9 days | James, Robert, Molly |
 | Architecture Design | 1 day | Everyone |
 | Visualisation Design | 4 days | Molly, Cyrus |
 | File IO System Implementation | 2 days | James |
-| Visualisation Implementation | 10 days | Molly, Cyrus |
+| Visualisation Implementation | 10 days | Molly, Cyrus, Liam |
 | Connecting Interfaces | 2 days | Liam |
-| Valid Scheduling Implementation | 3 days | Liam |
+| Valid Scheduling Implementation | 3 days | Robert |
 | Optimal Single-thread Scheduling Implementation | 6 days | Everyone |
 | Optimal Multi-thread Scheduling Implementation | 6 days | Everyone |
 | Code Documentation | 1 day | Everyone as needed, Liam |
