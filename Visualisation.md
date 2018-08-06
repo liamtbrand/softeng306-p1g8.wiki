@@ -18,3 +18,9 @@ Previous Year's implementations (for purely inspiration, of course):
 * [2016](https://github.com/Helen-Zhao/parallel-task-scheduler)
 * [2017](https://github.com/abtagle/revilo-task-scheduler/)
 * [2017](https://github.com/wilmol/Digraph-Scheduler/)
+
+## Visualisation Outputs
+* A visualisation of the search-space and the algorithm's progress through it.
+* A visual of the current best output.
+* A graph of the lower and upper bounds as the algorithm progresses
+* Progress bar, schedules searched, memory used.
