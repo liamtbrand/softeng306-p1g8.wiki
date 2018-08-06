@@ -4,12 +4,12 @@
   - [Documentation Tutorial](./Documentation-Tutorial)
 - [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
-  - [UML and Overview](./Algorithm-Architecture)
   - [Greedy Scheduling Algorithm](./Greedy-Scheduling-Algorithm)
 - [Architectural Design](./Architectural-Design)
   - [Argument Parsing Module](./Argument-Parsing-Module)
   - [DOT File Handler Module](./DOT-File-Handler-Module)
   - [Task Graph Module](./Task-Graph-Module)
+  - [Algorithm Architecture](./Algorithm-Architecture)
 - [Visualisation](./Visualisation)
 - Admin
   - [Meetings](./Meetings)
