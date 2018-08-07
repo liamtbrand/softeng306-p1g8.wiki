@@ -5,6 +5,7 @@
 * A* storage
 * Better heuristics
 * Better child schedule finder
+* Parellization
 
 ## Visualization
 * Design
