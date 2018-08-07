@@ -11,6 +11,7 @@
   - [Task Graph Module](./Task-Graph-Module)
   - [Algorithm Architecture](./Algorithm-Architecture)
 - [Visualisation](./Visualisation)
+  - [Greedy (CLI) Visualisation](Greedy-Visualisation-(CLI-output))
 - Admin
   - [Meetings](./Meetings)
   - [Plan](./Plan)
