@@ -8,5 +8,6 @@
 
 ## Visualization
 * Design
-* Mock up screen
-* 
+* Mock up screen, file dump, done friday
+* FXML system, display of the initial window.
+* Aggregate run-time monitor
