@@ -1,0 +1,1 @@
+One potential idea, involves having tabbed views of the same data (Gantt Chart, James' Triangle, A* Pathfinding).
