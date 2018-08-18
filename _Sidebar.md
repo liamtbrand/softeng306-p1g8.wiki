@@ -10,6 +10,7 @@
   - [DOT File Handler Module](./DOT-File-Handler-Module)
   - [Task Graph Module](./Task-Graph-Module)
   - [Algorithm Architecture](./Algorithm-Architecture)
+  - [Storage System](./Storage-System)
 - [Visualisation](./Visualisation)
   - [Greedy (CLI) Visualisation](Greedy-Visualisation-(CLI-output))
 - Admin
