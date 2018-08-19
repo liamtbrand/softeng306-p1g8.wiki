@@ -15,6 +15,7 @@
   - [Algorithm Optimisation](./Algorithm-Optimisation)
   - [Greedy Scheduling Algorithm](./Greedy-Scheduling-Algorithm)
   - [Branch and Bound Scheduling Algorithm](./Branch-and-Bound-Algorithm)
+  - [Parallel Branch and Bound](./Parallel-BnB)
 - [Architectural Design](./Architectural-Design)
   - [Argument Parsing Module](./Argument-Parsing-Module)
   - [DOT File Handler Module](./DOT-File-Handler-Module)
