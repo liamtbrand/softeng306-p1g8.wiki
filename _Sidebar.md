@@ -1,12 +1,5 @@
 - [Home](./)
-- Minutes
-  - [2018-07-19-Minutes](./2018-07-19-Minutes)
-  - [2018-07-30-Minutes](./2018-07-30-Minutes)
-  - [2018-07-31-Minutes](./2018-07-31-Minutes)
-  - [2018-08-07-Minutes](./Next-Steps)
-  - [2018-08-09-Minutes](./2018-08-09-Minutes)
-  - [2018-08-10-Minutes](./2018-08-10-Minutes)
-  - [2018-08-15-Minutes](./2018-08-15-Minutes)
+- [Minutes](./Meetings)
 - [Project Info](./Project-Info)
 - [Algorithm](./Algorithm)
   - [Pruning](./Pruning)
