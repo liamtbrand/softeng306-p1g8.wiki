@@ -8,9 +8,6 @@
   - [2018-08-10-Minutes](./2018-08-10-Minutes)
   - [2018-08-15-Minutes](./2018-08-15-Minutes)
 - [Project Info](./Project-Info)
-  - [Code Style](./Code-Style)
-  - [Git Practice](./Git-Practices)
-  - [Documentation Tutorial](./Documentation-Tutorial)
 - [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
   - [Storage and Reconstruction](./Schedule-Storage-and-Reconstruction)
@@ -32,6 +29,8 @@
   - [Plan](./Plan)
   - [Testing Log](./Testing-Log)
   - [Task Lengths and Job Allocations](./Task-Lengths-and-Job-Allocations)
-  - [Git](./Git-Practices)
+  - [Code Style](./Code-Style)
+  - [Git Practice](./Git-Practices)
+  - [Documentation Tutorial](./Documentation-Tutorial)
 
 See Pages above for all other (including orphaned) pages.
