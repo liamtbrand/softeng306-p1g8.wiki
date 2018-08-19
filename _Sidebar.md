@@ -8,6 +8,7 @@
   - [2018-08-15-Minutes](./2018-08-15-Minutes)
 - [Project Info](./Project-Info)
   - [Code Style](./Code-Style)
+  - [Git Practice](./Git-Practices)
   - [Documentation Tutorial](./Documentation-Tutorial)
 - [Algorithm](./Algorithm)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
