@@ -23,7 +23,6 @@
 - [Visualisation](./Visualisation)
   - [Greedy (CLI) Visualisation](Greedy-Visualisation-(CLI-output))
   - [Visualisation](./Visualisation)
-  - []
 - Admin
   - [Meetings](./Meetings)
   - [Plan](./Plan)
