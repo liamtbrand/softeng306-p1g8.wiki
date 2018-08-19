@@ -9,6 +9,7 @@
   - [2018-08-15-Minutes](./2018-08-15-Minutes)
 - [Project Info](./Project-Info)
 - [Algorithm](./Algorithm)
+  - [Pruning](./Pruning)
   - [Algorithm Optimisation](./Algorithm-Optimisation)
   - [Storage and Reconstruction](./Schedule-Storage-and-Reconstruction)
   - [Greedy Scheduling Algorithm](./Greedy-Scheduling-Algorithm)
