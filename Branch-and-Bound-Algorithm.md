@@ -1,5 +1,5 @@
 # Description
-Implementation of `Algorithm` interface that always produces a complete and optimal schedule. This algorithm has a polynomial run time and low memory usage.
+Implementation of `Algorithm` interface that always produces a complete and optimal schedule.
 
 # Purpose
 You can use this greedy algorithm to get a nice upper-bound on a optimal schedule in a short time. 
