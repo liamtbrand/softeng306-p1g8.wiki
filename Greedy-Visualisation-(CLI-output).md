@@ -1,5 +1,33 @@
-Our current visualisation for the Greedy Implementation, is as follows:
+# CLI visualisation for the Greedy Implementation
 
-For an input of:
+Our current CLI visualisation for the Greedy Implementation, is as follows:
 
-![Alternative Text](./example_input_graph)
+Upon completion, the program prints out a series of tasks on processors, using special characters like || and = to separate out the individual processors. The total run-time is logged, as well as how many processors were used, given the input number.
+
+An example is given below:
+
+For a graph:
+
+
+***
+
+
+![](https://cyrus-raitava.me/example_input_graph.png)
+
+***
+
+visualised as:
+
+![](https://cyrus-raitava.me/graph_visualisation.png)
+
+***
+
+the model answer is:
+
+![](https://cyrus-raitava.me/schedule_visualisation.png)
+
+***
+
+which we print as:
+
+![](https://cyrus-raitava.me/greedy_CLI_output.png)
