@@ -18,16 +18,16 @@ For a graph:
 
 visualised as:
 
-![](https://cyrus-raitava.me/graph_visualisation.png)
+![](https://cyrus-raitava.github.io/graph_visualisation.png)
 
 ***
 
 the model answer is:
 
-![](https://cyrus-raitava.me/schedule_visualisation.png)
+![](https://cyrus-raitava.github.io/schedule_visualisation.png)
 
 ***
 
 which we print as:
 
-![](https://cyrus-raitava.me/greedy_CLI_output.png)
+![](https://cyrus-raitava.github.io/greedy_CLI_output.png)
